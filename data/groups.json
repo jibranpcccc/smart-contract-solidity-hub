@@ -1,5 +1,24 @@
 [
   {
+    "id": "smart-contract-solidity-security-hub-github-11",
+    "title": "OWASP CheatSheet Discussions",
+    "platform": "GitHub",
+    "category": "AppSec",
+    "memberCount": "65,000+ contributors",
+    "description": "Official community contributions and reviews on OWASP application security best practices.",
+    "joinUrl": "https://github.com/OWASP/CheatSheetSeries/discussions",
+    "tags": [
+      "owasp",
+      "github",
+      "appsec",
+      "security"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-30"
+  },
+  {
     "id": "smart-contract-solidity-security-hub-forum-10",
     "title": "Hack The Box Community Forum",
     "platform": "Forum",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-29"
   },
   {
@@ -568,24 +587,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "smart-contract-solidity-security-hub-github-11",
-    "title": "OWASP CheatSheet Discussions",
-    "platform": "GitHub",
-    "category": "AppSec",
-    "memberCount": "65,000+ contributors",
-    "description": "Official community contributions and reviews on OWASP application security best practices.",
-    "joinUrl": "https://github.com/OWASP/CheatSheetSeries/discussions",
-    "tags": [
-      "owasp",
-      "github",
-      "appsec",
-      "security"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "smart-contract-solidity-security-hub-reddit-12",
